@@ -4,7 +4,7 @@ title: MBN Uploader — Privacy Policy
 
 # MBN Uploader — Privacy Policy
 
-**Last updated:** 2026-12-23
+**Last updated:** 2026-12-28
 
 ## 1. Who this policy covers
 
@@ -61,6 +61,12 @@ As the application is single-operator and does not process data of any other
 user, standard data-subject rights (access, deletion, portability) apply solely
 to the operator, who already has full control over all stored data on their
 local machine.
+
+## YouTube uploads
+
+This is a private tool used by one person. It uploads that person's own videos
+to their own YouTube channels. Access keys stay on that person's computer and
+are not shared with anyone.
 
 ## 8. Changes to this policy
 
